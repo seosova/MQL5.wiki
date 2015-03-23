@@ -1,7 +1,5 @@
 # RoadMap
-
 23.03.2015 
-
 ***
 ***Done:*** Load news history complite. Now load 7 files for all news params. 
 
