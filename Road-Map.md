@@ -17,3 +17,5 @@
 25.05.2015
 ***
 **Need:** Write SetNewsDateTimeHande function about set handle nearby time's event.
+
+**EDIT:** Whaiting when i learn class inherit.
